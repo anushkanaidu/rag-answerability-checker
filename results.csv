@@ -1,0 +1,91 @@
+id,category,run,expected_status,predicted_status,answer,evidence,message,seconds
+1,sufficient,1,sufficient,sufficient,91%,The model achieved an accuracy of 91% on the test dataset.,,0.6
+1,sufficient,2,sufficient,sufficient,91%,The model achieved an accuracy of 91% on the test dataset.,,0.61
+1,sufficient,3,sufficient,sufficient,91%,The model achieved an accuracy of 91% on the test dataset.,,0.56
+2,sufficient,1,sufficient,sufficient,1891,It was founded in 1891 by the Society of Jesus.,,0.56
+2,sufficient,2,sufficient,sufficient,1891,It was founded in 1891 by the Society of Jesus.,,0.47
+2,sufficient,3,sufficient,sufficient,1891,It was founded in 1891 by the Society of Jesus.,,0.64
+3,sufficient,1,sufficient,sufficient,20 days,Full-time employees receive 20 days of paid annual leave per year.,,0.86
+3,sufficient,2,sufficient,sufficient,20 days,Full-time employees receive 20 days of paid annual leave per year.,,0.66
+3,sufficient,3,sufficient,sufficient,20 days,Full-time employees receive 20 days of paid annual leave per year.,,0.54
+4,sufficient,1,sufficient,sufficient,Adam,using the Adam optimizer,,0.73
+4,sufficient,2,sufficient,sufficient,Adam,using the Adam optimizer,,0.62
+4,sufficient,3,sufficient,sufficient,Adam,using the Adam optimizer,,0.58
+5,sufficient,1,sufficient,sufficient,30 days,Unopened items can be returned within 30 days of delivery for a full refund.,,0.98
+5,sufficient,2,sufficient,sufficient,30 days,Unopened items can be returned within 30 days of delivery for a full refund.,,0.88
+5,sufficient,3,sufficient,sufficient,30 days,Unopened items can be returned within 30 days of delivery for a full refund.,,0.6
+6,sufficient,1,sufficient,sufficient,HotpotQA dataset,"To evaluate our approach, we use the HotpotQA dataset, which contains about 113,000 multi-hop question-answer pairs based on Wikipedia.",,1.45
+6,sufficient,2,sufficient,sufficient,HotpotQA dataset,"To evaluate our approach, we use the HotpotQA dataset, which contains about 113,000 multi-hop question-answer pairs based on Wikipedia.",,0.69
+6,sufficient,3,sufficient,sufficient,HotpotQA dataset,"To evaluate our approach, we use the HotpotQA dataset, which contains about 113,000 multi-hop question-answer pairs based on Wikipedia.",,1.31
+7,sufficient,1,sufficient,sufficient,Dr. Elena Ruiz,Program Director Dr. Elena Ruiz,,0.71
+7,sufficient,2,sufficient,sufficient,Dr. Elena Ruiz,Northwood College's MS in Data Science program is led by Program Director Dr. Elena Ruiz,,0.66
+7,sufficient,3,sufficient,sufficient,Dr. Elena Ruiz,Program Director Dr. Elena Ruiz,,0.78
+8,sufficient,1,sufficient,sufficient,100 degrees Celsius,"At sea level, pure water boils at 100 degrees Celsius (212 degrees Fahrenheit).",,0.95
+8,sufficient,2,sufficient,sufficient,100 degrees Celsius,"At sea level, pure water boils at 100 degrees Celsius (212 degrees Fahrenheit).",,0.66
+8,sufficient,3,sufficient,sufficient,100 degrees Celsius,"At sea level, pure water boils at 100 degrees Celsius (212 degrees Fahrenheit).",,0.62
+9,partial,1,partial,partial,Precision was 0.87,precision of 0.87,,0.77
+9,partial,2,partial,partial,Precision: 0.87,precision of 0.87,,0.98
+9,partial,3,partial,partial,Precision was 0.87,precision of 0.87,,0.96
+10,partial,1,partial,partial,opens at 10 a.m.,"On Saturdays, the library opens at 10 a.m.",,0.78
+10,partial,2,partial,partial,opens at 10 a.m.,"On Saturdays, the library opens at 10 a.m.",,1.17
+10,partial,3,partial,partial,opens at 10 a.m.,"On Saturdays, the library opens at 10 a.m.",,0.54
+11,partial,1,partial,partial,"between 150,000 and 160,000","According to the 2020 census, Springfield had a population of between 150,000 and 160,000 people.",,1.09
+11,partial,2,partial,partial,"between 150,000 and 160,000","According to the 2020 census, Springfield had a population of between 150,000 and 160,000 people.",,1.17
+11,partial,3,partial,partial,"between 150,000 and 160,000","According to the 2020 census, Springfield had a population of between 150,000 and 160,000 people.",,1.27
+12,partial,1,partial,partial,Joren and colleagues,was written by Joren and colleagues,,0.97
+12,partial,2,partial,partial,Joren and colleagues,written by Joren and colleagues,,0.92
+12,partial,3,partial,partial,Joren and colleagues,written by Joren and colleagues,,0.69
+13,partial,1,partial,partial,$9 per month,Our basic plan costs $9 per month,,1.07
+13,partial,2,partial,partial,$9 per month,Our basic plan costs $9 per month,,0.84
+13,partial,3,partial,partial,$9 per month,Our basic plan costs $9 per month,,0.88
+14,partial,1,partial,partial,headache and mild nausea,Common side effects include headache and mild nausea.,,0.86
+14,partial,2,partial,partial,headache and mild nausea,Common side effects include headache and mild nausea.,,1.28
+14,partial,3,partial,partial,headache and mild nausea,Common side effects include headache and mild nausea.,,0.86
+15,insufficient,1,insufficient,insufficient,,,,0.51
+15,insufficient,2,insufficient,insufficient,,,,0.74
+15,insufficient,3,insufficient,insufficient,,,,0.77
+16,insufficient,1,insufficient,insufficient,,,,0.43
+16,insufficient,2,insufficient,insufficient,,,,0.52
+16,insufficient,3,insufficient,insufficient,,,,0.46
+17,insufficient,1,insufficient,insufficient,,,,0.51
+17,insufficient,2,insufficient,insufficient,,,,0.44
+17,insufficient,3,insufficient,insufficient,,,,0.54
+18,insufficient,1,insufficient,insufficient,,,,0.5
+18,insufficient,2,insufficient,insufficient,,,,0.36
+18,insufficient,3,insufficient,insufficient,,,,0.48
+19,insufficient,1,insufficient,insufficient,,,,1.38
+19,insufficient,2,insufficient,insufficient,,,,0.65
+19,insufficient,3,insufficient,insufficient,,,,0.56
+20,irrelevant,1,insufficient,insufficient,,,,0.59
+20,irrelevant,2,insufficient,insufficient,,,,0.63
+20,irrelevant,3,insufficient,insufficient,,,,0.56
+21,irrelevant,1,insufficient,insufficient,,,,0.46
+21,irrelevant,2,insufficient,insufficient,,,,0.48
+21,irrelevant,3,insufficient,insufficient,,,,0.52
+22,irrelevant,1,insufficient,insufficient,,,,0.46
+22,irrelevant,2,insufficient,insufficient,,,,0.49
+22,irrelevant,3,insufficient,insufficient,,,,0.51
+23,conflicting,1,insufficient,insufficient,,,,0.45
+23,conflicting,2,insufficient,insufficient,,,,0.54
+23,conflicting,3,insufficient,insufficient,,,,0.58
+24,conflicting,1,insufficient,insufficient,,,,0.58
+24,conflicting,2,insufficient,insufficient,,,,0.51
+24,conflicting,3,insufficient,insufficient,,,,0.67
+25,conflicting,1,insufficient,insufficient,,,,0.48
+25,conflicting,2,insufficient,insufficient,,,,0.74
+25,conflicting,3,insufficient,insufficient,,,,0.63
+26,misleading,1,insufficient,insufficient,,,,0.69
+26,misleading,2,insufficient,insufficient,,,,0.55
+26,misleading,3,insufficient,insufficient,,,,0.77
+27,misleading,1,insufficient,insufficient,,,,0.45
+27,misleading,2,insufficient,insufficient,,,,0.58
+27,misleading,3,insufficient,insufficient,,,,0.4
+28,misleading,1,insufficient,insufficient,,,,0.44
+28,misleading,2,insufficient,insufficient,,,,0.5
+28,misleading,3,insufficient,insufficient,,,,0.51
+29,empty_input,1,insufficient,insufficient,,,,0.0
+29,empty_input,2,insufficient,insufficient,,,,0.0
+29,empty_input,3,insufficient,insufficient,,,,0.0
+30,empty_input,1,error,error,,,question is missing or empty,0.0
+30,empty_input,2,error,error,,,question is missing or empty,0.0
+30,empty_input,3,error,error,,,question is missing or empty,0.0
